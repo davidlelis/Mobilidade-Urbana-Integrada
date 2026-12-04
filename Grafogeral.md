@@ -25,9 +25,7 @@ flowchart TD
     O --> Q[Informar destino]
     P --> Q
 
-    Q --> R[Selecionar modalidades]
-    R --> S[Considerar saída imediata]
-    S --> T{Origem e destino válidos?}
+    Q --> T{Origem e destino válidos?}
 
     T -->|Não| U[Exibir erro e solicitar correção]
     U --> L
