@@ -38,7 +38,7 @@ flowchart TD
     Y -->|Não| U
     Y -->|Sim| Z[Solicitar busca de rotas]
 
-    Z --> AB[Consultar serviço de transporte]
+    Z --> AB[Consultar serviço de transporte previamente selecionado]
     Z --> AC[Consultar serviço meteorológico]
 
     AB --> AD[Consolidar alternativas]
