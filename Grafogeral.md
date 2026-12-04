@@ -1,4 +1,4 @@
-
+```mermaid
 flowchart TD
     A([Início]) --> B[Tela inicial]
     B --> C{Possui cadastro?}
