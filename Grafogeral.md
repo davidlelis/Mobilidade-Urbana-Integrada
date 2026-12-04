@@ -44,7 +44,7 @@ flowchart TD
     AB --> AD[Consolidar alternativas]
     AC --> AD
 
-    Z -->|Sim| AF{Há rotas armazenadas válidas até 24h?}
+    Z --> AF{Há rotas armazenadas válidas até 24h?}
     AF -->|Sim| AG[Utilizar rotas armazenadas e avisar desatualização]
     AF -->|Não| AH[Identificar indisponibilidade]
     AG --> AD
