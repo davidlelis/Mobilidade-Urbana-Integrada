@@ -50,9 +50,6 @@ flowchart TD
     AG --> AD
     AH --> AD
 
-    AB --> AD
-    AC --> AD
-
     AD --> AI{Existem alternativas?}
     AI -->|Não| AJ[Informar ausência de alternativas]
     AJ --> AK[Orientar revisão dos parâmetros]
