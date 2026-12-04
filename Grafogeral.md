@@ -38,15 +38,13 @@ flowchart TD
     Y -->|Não| U
     Y -->|Sim| Z[Solicitar busca de rotas]
 
-    Z --> AA[Consultar serviço de mapas e rotas]
     Z --> AB[Consultar serviço de transporte]
     Z --> AC[Consultar serviço meteorológico]
 
-    AA --> AD[Consolidar alternativas]
-    AB --> AD
+    AB --> AD[Consolidar alternativas]
     AC --> AD
 
-    AA -->|Sim| AF{Há rotas armazenadas válidas até 24h?}
+    Z -->|Sim| AF{Há rotas armazenadas válidas até 24h?}
     AF -->|Sim| AG[Utilizar rotas armazenadas e avisar desatualização]
     AF -->|Não| AH[Identificar indisponibilidade]
     AG --> AD
