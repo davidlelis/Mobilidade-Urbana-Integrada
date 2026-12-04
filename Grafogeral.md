@@ -49,8 +49,7 @@ flowchart TD
     AB --> AD
     AC --> AD
 
-    AA --> AE{Serviço de rotas indisponível?}
-    AE -->|Sim| AF{Há rotas armazenadas válidas até 24h?}
+    AA -->|Sim| AF{Há rotas armazenadas válidas até 24h?}
     AF -->|Sim| AG[Utilizar rotas armazenadas e avisar desatualização]
     AF -->|Não| AH[Identificar indisponibilidade]
     AG --> AD
