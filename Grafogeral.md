@@ -72,12 +72,10 @@ flowchart TD
     AO -->|Sim| AP[Escolher um critério]
     AP --> AQ[Ordenar alternativas]
     AO -->|Não| AR[Manter ordem sem critério específico]
-    AQ --> AS[Consultar alternativas]
+    AQ --> AS[Consultar e selecionar alternativa]
     AR --> AS
-
-    AS --> AT[Selecionar uma alternativa]
-    AT --> AU[Visualizar detalhes]
-    AT --> AV[Visualizar rota no mapa]
+    AS --> AU[Visualizar detalhes]
+    AS --> AV[Visualizar rota no mapa]
     AU --> AW[Consultar trechos, duração e custos disponíveis]
     AV --> AW
     AW --> AX([Usuário escolhe a alternativa])
