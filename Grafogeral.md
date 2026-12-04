@@ -31,9 +31,8 @@ flowchart TD
     U --> L
 
     T -->|Sim| V{Locais ambíguos?}
-    V -->|Sim| W[Apresentar opções de localização]
-    W --> X[Confirmar localização]
-    X --> Y{Origem e destino diferentes e na RMBH?}
+    V -->|Sim| W[Apresentar e selecionar opções de localização]
+    W --> Y{Origem e destino diferentes e na RMBH?}
     V -->|Não| Y
 
     Y -->|Não| U
