@@ -55,10 +55,7 @@ flowchart TD
     AJ --> AK[Orientar revisão dos parâmetros]
     AK --> K
 
-    AI -->|Sim| AL[Exibir alternativas disponíveis]
-    AL --> AM[Exibir modalidades, duração e distância]
-    AM --> AN[Exibir dados de transporte e meteorologia]
-    AN --> AO{Selecionar critério de comparação?}
+    AI -->|Sim| AO{Selecionar critério de comparação?}
 
     AO -->|Sim| AP[Escolher um critério]
     AP --> AQ[Ordenar alternativas]
